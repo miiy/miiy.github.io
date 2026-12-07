@@ -12,6 +12,13 @@ sudo lsmod |grep nbd
 sudo modprobe nbd max_part=8
 ```
 
+连接并挂载，分区号换成 `fdisk` 里看到的那一个
+
+```bash
+sudo modprobe nbd max_part=8 \
+&& sudo qemu-nbd --connect=/dev/nbd0 /path/to/image.qcow2 \
+&& sudo mount /dev/nbd0p1 qcow2_mount_point
+```
 
 连接 qemu-nbd
 
@@ -37,8 +44,17 @@ Device      Start       End   Sectors  Size Type
 
 挂载分区
 
+分区号视镜像而定，上例是 `nbd0p2`，有的镜像是 `nbd0p1`，以 `fdisk -l` 的结果为准
+
 ```bash
 sudo mount /dev/nbd0p2 qcow2_mount_point
+```
+
+虚拟机还在运行时用只读挂载，避免两边同时写坏文件系统
+
+```bash
+sudo qemu-nbd -r --connect=/dev/nbd0 /path/to/image.qcow2
+sudo mount -o ro /dev/nbd0p2 qcow2_mount_point
 ```
 
 卸载分区和断开连接

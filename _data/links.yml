@@ -76,6 +76,10 @@ groups:
   - name: Go 项目布局规范
     url: https://github.com/golang-standards/project-layout
     icon: https://github.com/favicon.ico
+  - name: Golang Developer Roadmap
+    url: https://github.com/darius-khll/golang-developer-roadmap
+    desc: Go 开发者学习路线图
+    icon: https://github.com/favicon.ico
   - name: Go Web 编程
     url: https://github.com/astaxie/build-web-application-with-golang
     icon: https://github.com/favicon.ico
@@ -115,6 +119,10 @@ groups:
   - name: Traefik
     url: https://traefik.io/
     icon: https://traefik.io/favicon.ico
+  - name: DTM
+    url: https://www.dtm.pub/
+    desc: 分布式事务框架
+    icon: https://www.dtm.pub/dtm.svg
   - name: RegExr
     url: https://regexr.com/
     icon: https://regexr.com/favicon.ico
@@ -174,6 +182,10 @@ groups:
   - name: Docs Home
     url: https://helm.sh/docs/
     icon: https://helm.sh/img/helm.svg
+  - name: Tekton
+    url: https://tekton.dev/
+    desc: Kubernetes 原生 CI/CD 流水线
+    icon: https://tekton.dev/favicons/favicon-32x32.png
   - name: Docker
     url: https://www.docker.com/
     icon: https://www.docker.com/favicon.ico
@@ -258,6 +270,10 @@ groups:
     url: https://github.com/Kong/kong
     desc: 微服务 API 网关
     icon: https://github.com/favicon.ico
+  - name: Kong Gateway 安装
+    url: https://konghq.com/install/
+    desc: Kong 网关安装与部署文档
+    icon: https://konghq.com/favicon.ico
 - title: Ops
   description: 服务端组件、中间件与运维工具。
   items:
@@ -282,6 +298,17 @@ groups:
   - name: OpenStack
     url: https://docs.openstack.org/zh_CN/
     icon: https://docs.openstack.org/favicon.ico
+- title: Security
+  description: 安全测试与渗透工具。
+  items:
+  - name: sqlmap
+    url: https://github.com/sqlmapproject/sqlmap
+    desc: 自动化 SQL 注入检测与利用工具
+    icon: https://github.com/favicon.ico
+  - name: PortSwigger
+    url: https://portswigger.net/
+    desc: Burp Suite 官方站点与 Web 安全学院
+    icon: https://portswigger.net/favicon.ico
 - title: Kafka
   description: 消息队列文档、中文资料与监控。
   items:
@@ -568,6 +595,14 @@ groups:
     url: https://www.imooc.com/
     desc: 编程入门与实战课程
     icon: https://www.imooc.com/favicon.ico
+  - name: 牛客 · 面试中心
+    url: https://www.nowcoder.com/interview/center
+    desc: 互联网面试题库与面经
+    icon: https://www.nowcoder.com/favicon.ico
+  - name: 51CTO 学堂
+    url: https://edu.51cto.com/
+    desc: IT 职业培训视频课程
+    icon: https://home.51cto.com/favicon.ico
 - title: Blogs
   description: 高质量技术博客。
   items:
