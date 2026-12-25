@@ -25,6 +25,25 @@ groups:
     url: https://github.com/skywind3000/awesome-cheatsheets/blob/master/editors/vim.txt
     desc: 常用 Vim 命令速查
     icon: https://github.com/favicon.ico
+  - name: GDB 官方文档
+    url: https://sourceware.org/gdb/documentation/
+    desc: GDB 官方文档与手册
+    icon: https://sourceware.org/favicon.ico
+  - name: 用GDB调试程序
+    url: https://blog.csdn.net/haoel/article/details/2879
+    desc: 用GDB调试程序系列
+    icon: https://blog.csdn.net/favicon.ico
+- title: CMake
+  description: CMake 教程与中文文档。
+  items:
+  - name: Modern CMake 简体中文版
+    url: https://modern-cmake-cn.github.io/Modern-CMake-zh_CN/
+    desc: Modern CMake 中文译本
+    icon: https://modern-cmake-cn.github.io/Modern-CMake-zh_CN/favicon.ico
+  - name: CMake 官方 Tutorial
+    url: https://cmake.org/cmake/help/latest/guide/tutorial/index.html
+    desc: CMake 官方入门教程
+    icon: https://cmake.org/favicon.ico
 - title: Rust
   description: 语言基础、异步生态和社区资料。
   items:
@@ -299,7 +318,7 @@ groups:
     url: https://docs.openstack.org/zh_CN/
     icon: https://docs.openstack.org/favicon.ico
 - title: Security
-  description: 安全测试与渗透工具。
+  description: 安全测试、渗透与 TLS 工具。
   items:
   - name: sqlmap
     url: https://github.com/sqlmapproject/sqlmap
@@ -309,6 +328,10 @@ groups:
     url: https://portswigger.net/
     desc: Burp Suite 官方站点与 Web 安全学院
     icon: https://portswigger.net/favicon.ico
+  - name: OpenSSL Cookbook
+    url: https://www.feistyduck.com/library/openssl-cookbook/online/
+    desc: OpenSSL 实战手册（在线版）
+    icon: https://www.feistyduck.com/favicon.ico
 - title: Kafka
   description: 消息队列文档、中文资料与监控。
   items:
@@ -328,6 +351,13 @@ groups:
     url: https://www.orchome.com/kafka/index
     desc: Kafka 入门到进阶中文教程
     icon: https://www.orchome.com/favicon.ico
+- title: RabbitMQ
+  description: RabbitMQ 官方教程与文档。
+  items:
+  - name: RabbitMQ Tutorials
+    url: https://www.rabbitmq.com/tutorials
+    desc: RabbitMQ 官方入门教程
+    icon: https://www.rabbitmq.com/img/rabbitmq-logo.svg
 - title: Elasticsearch
   description: 搜索引擎文档与中文指南。
   items:
@@ -336,6 +366,10 @@ groups:
     icon: https://www.elastic.co/favicon.ico
   - name: Elastic 官网
     url: https://www.elastic.co/
+    icon: https://www.elastic.co/favicon.ico
+  - name: Elastic Docs 指南索引
+    url: https://www.elastic.co/guide/index.html
+    desc: Elastic Stack 8.19 及更早版本的官方文档索引
     icon: https://www.elastic.co/favicon.ico
   - name: medcl/elasticsearch-analysis-ik
     url: https://github.com/infinilabs/analysis-ik
@@ -513,6 +547,10 @@ groups:
   - name: Deep Learning
     url: https://www.deeplearningbook.org/
     icon: https://www.deeplearningbook.org/favicon.ico
+  - name: MiniMind
+    url: https://github.com/jingyaogong/minimind
+    desc: 从零训练 64M 小模型的 LLM 教程
+    icon: https://github.com/favicon.ico
 - title: Algorithm
   description: 算法可视化与刷题。
   items:
@@ -677,6 +715,10 @@ groups:
     url: https://www.h5anli.com/
     desc: 创意 H5 案例
     icon: https://www.h5anli.com/favicon.ico
+  - name: GitHub Trending
+    url: https://github.com/trending
+    desc: GitHub 热门趋势仓库榜
+    icon: https://github.com/favicon.ico
 - title: Tools
   description: 日常小工具。
   items:
